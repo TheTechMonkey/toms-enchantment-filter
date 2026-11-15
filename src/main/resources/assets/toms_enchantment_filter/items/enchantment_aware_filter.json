@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "toms_enchantment_filter:item/enchantment_aware_filter"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "item.toms_enchantment_filter.enchantment_aware_filter": "Enchantment-Aware Item Filter",
+  "tooltip.toms_enchantment_filter.description": "Filters by item and enchantment state",
+  "tooltip.toms_enchantment_filter.mode": "Enchantment mode: %s",
+  "tooltip.toms_enchantment_filter.mode.any": "Any",
+  "tooltip.toms_enchantment_filter.mode.enchanted": "Enchanted only",
+  "tooltip.toms_enchantment_filter.mode.unenchanted": "Unenchanted only",
+  "tooltip.toms_enchantment_filter.controls": "Set the mode inside the filter screen",
+  "button.toms_enchantment_filter.mode.any": "A",
+  "button.toms_enchantment_filter.mode.enchanted": "E",
+  "button.toms_enchantment_filter.mode.unenchanted": "U",
+  "tooltip.toms_enchantment_filter.mode_button": "Enchantment mode: %s"
+}

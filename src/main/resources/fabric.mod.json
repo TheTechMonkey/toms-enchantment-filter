@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "toms_enchantment_filter",
+  "version": "${version}",
+  "name": "Tom's Enchantment Filter",
+  "description": "Adds an enchantment-aware item filter for Tom's Simple Storage.",
+  "authors": ["TechMonkey"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.techmonkey.tomsenchantmentfilter.TomsEnchantmentFilter"]
+  },
+  "mixins": [
+    "toms_enchantment_filter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "toms_storage": ">=2.12.1"
+  }
+}

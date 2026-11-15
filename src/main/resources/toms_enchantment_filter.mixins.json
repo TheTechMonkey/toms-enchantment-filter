@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.techmonkey.tomsenchantmentfilter.mixin",
+  "mixins": [
+    "AbstractSimpleItemFilterAccessor",
+    "ItemFilterMenuMixin"
+  ],
+  "client": [
+    "ItemFilterScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

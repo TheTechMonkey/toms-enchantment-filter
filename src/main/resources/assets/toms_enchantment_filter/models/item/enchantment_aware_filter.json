@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "toms_enchantment_filter:item/enchantment_aware_filter"
+  }
+}

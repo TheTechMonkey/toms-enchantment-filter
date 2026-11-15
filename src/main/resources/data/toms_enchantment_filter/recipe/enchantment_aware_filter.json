@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "toms_storage:item_filter",
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "id": "toms_enchantment_filter:enchantment_aware_filter"
+  }
+}
