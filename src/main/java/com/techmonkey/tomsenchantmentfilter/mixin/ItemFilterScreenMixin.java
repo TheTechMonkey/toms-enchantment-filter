@@ -46,7 +46,7 @@ public abstract class ItemFilterScreenMixin extends AbstractFilteredScreen<ItemF
 
     @Inject(method = "extractRenderState", at = @At("HEAD"))
     private void tomsEnchantmentFilter$refreshModeButton(
-            GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta, CallbackInfo ci) {
+            GuiGraphicsExtractor graphics, CallbackInfo ci) {
         tomsEnchantmentFilter$refreshButton();
     }
 

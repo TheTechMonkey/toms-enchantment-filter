@@ -15,9 +15,9 @@
   ],
   "depends": {
     "fabricloader": ">=0.19.5",
-    "minecraft": "26.3",
+    "minecraft": "~26.4",
     "java": ">=25",
     "fabric-api": "*",
-    "toms_storage": ">=2.12.1"
+    "toms_storage": ">=2.13.0"
   }
 }
